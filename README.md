@@ -1,6 +1,12 @@
-# Pi Agent for Python
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
-[**English**](README.md) | [简体中文](README.zh-CN.md)
+<p align="center">
+  <img src="./docs/media/terminal.webp" width="100%" alt="A pixel art coding desk with a file tree, a code diff and a terminal prompt lit by a desk lamp.">
+</p>
+
+# Pi Agent for Python
 
 **A readable, testable Python implementation of Pi's coding-agent behavior.**
 

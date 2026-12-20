@@ -1,6 +1,12 @@
-# Pi Agent for Python
+<p align="center">
+  <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
+</p>
 
-[English](README.md) | [**简体中文**](README.zh-CN.md)
+<p align="center">
+  <img src="./docs/media/terminal.webp" width="100%" alt="台灯旁的像素风终端显示项目文件、代码改动和等待输入的命令行。">
+</p>
+
+# Pi Agent for Python
 
 **一个可读、可测试的 Pi 编程 Agent 行为 Python 实现。**
 
