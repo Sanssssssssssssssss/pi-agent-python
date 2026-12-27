@@ -1,4 +1,10 @@
 <p align="center">
+  <img src="./docs/media/wordmark.svg" width="350" alt="">
+</p>
+
+<h1 align="center">Pi Agent for Python</h1>
+
+<p align="center">
   <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
@@ -6,23 +12,28 @@
   <img src="./docs/media/terminal.webp" width="100%" alt="A pixel art coding desk with a file tree, a code diff and a terminal prompt lit by a desk lamp.">
 </p>
 
-# Pi Agent for Python
+<p align="center">
+  <strong>Use Pi in the terminal or import the agent loop into Python.</strong><br>
+  Open a session or ask for a repository summary with <code>--print</code>.
+</p>
 
-**A readable, testable Python implementation of Pi's coding-agent behavior.**
+<p align="center">
+  <strong><a href="#install-and-run-in-three-minutes">Install and run</a></strong> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#verified-pi-0841-behavior">Verified behavior</a> ·
+  <a href="#current-limitations">Limits</a>
+</p>
 
-Pi Agent for Python is an unofficial project derived from
-[Tau](https://github.com/huggingface/tau) and verified against the observable behavior
-of [Pi 0.84.1](https://github.com/badlogic/pi-mono). It is not an official Pi or Tau
-release.
+This unofficial implementation builds on [Tau](https://github.com/huggingface/tau) and checks its behavior against [Pi 0.84.1](https://github.com/badlogic/pi-mono).
+
+![Pi Agent for Python TUI](docs/assets/pi-agent-tui.svg)
+
+_Captured from the actual Textual app with deterministic, sanitized fixture data._
 
 [![CI](https://github.com/Sanssssssssssssssss/pi-agent-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Sanssssssssssssssss/pi-agent-python/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/pi-agent-python)](https://pypi.org/project/pi-agent-python/)
 [![Python](https://img.shields.io/pypi/pyversions/pi-agent-python)](https://pypi.org/project/pi-agent-python/)
 [![License](https://img.shields.io/github/license/Sanssssssssssssssss/pi-agent-python)](LICENSE)
-
-![Pi Agent for Python TUI](docs/assets/pi-agent-tui.svg)
-
-_Captured from the actual Textual app with deterministic, sanitized fixture data._
 
 ## Install and run in three minutes
 

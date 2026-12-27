@@ -1,4 +1,10 @@
 <p align="center">
+  <img src="./docs/media/wordmark.svg" width="350" alt="">
+</p>
+
+<h1 align="center">Pi Agent for Python</h1>
+
+<p align="center">
   <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
 </p>
 
@@ -6,23 +12,28 @@
   <img src="./docs/media/terminal.webp" width="100%" alt="台灯旁的像素风终端显示项目文件、代码改动和等待输入的命令行。">
 </p>
 
-# Pi Agent for Python
+<p align="center">
+  <strong>在终端里写代码，也能把同一套 Agent 接进 Python 应用。</strong><br>
+  打开交互界面，或用 <code>--print</code> 让它读完仓库写一份摘要。
+</p>
 
-**一个可读、可测试的 Pi 编程 Agent 行为 Python 实现。**
+<p align="center">
+  <strong><a href="#三分钟安装与运行">安装与运行</a></strong> ·
+  <a href="#架构">架构</a> ·
+  <a href="#已验证的-pi-0841-行为">验证范围</a> ·
+  <a href="#当前限制">限制</a>
+</p>
 
-Pi Agent for Python 是一个非官方项目，派生自
-[Tau](https://github.com/huggingface/tau)，并按
-[Pi 0.84.1](https://github.com/badlogic/pi-mono) 的可观察行为进行验证。它不是 Pi 或
-Tau 的官方发行版。
+这是基于 [Tau](https://github.com/huggingface/tau) 的非官方实现，已对照 [Pi 0.84.1](https://github.com/badlogic/pi-mono) 的可观察行为进行验证。
+
+![Pi Agent for Python TUI](docs/assets/pi-agent-tui.svg)
+
+_截图由实际 Textual 应用使用确定性、脱敏的夹具数据生成。_
 
 [![CI](https://github.com/Sanssssssssssssssss/pi-agent-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Sanssssssssssssssss/pi-agent-python/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/pi-agent-python)](https://pypi.org/project/pi-agent-python/)
 [![Python](https://img.shields.io/pypi/pyversions/pi-agent-python)](https://pypi.org/project/pi-agent-python/)
 [![License](https://img.shields.io/github/license/Sanssssssssssssssss/pi-agent-python)](LICENSE)
-
-![Pi Agent for Python TUI](docs/assets/pi-agent-tui.svg)
-
-_截图由实际 Textual 应用使用确定性、脱敏的夹具数据生成。_
 
 ## 三分钟安装与运行
 
